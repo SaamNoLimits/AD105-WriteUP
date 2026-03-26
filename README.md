@@ -1,9 +1,10 @@
 # AD105 — Cracking a Hardened Multi-Forest Active Directory Lab
 
 > **Author:** saamnolimits | **Platform:** SecDojo | **Lab:** AD105
-> **Difficulty:** Hard | **Category:** Active Directory / Red Team
+> **Difficulty:** ADVANCED | **Category:** Active Directory / Red Team
 
----
+---![WhatsApp Image 2026-03-18 at 15 42 11](https://github.com/user-attachments/assets/c02aba72-9817-4d7b-9e10-83601d9b8399)
+
 
 ## Table of Contents
 
